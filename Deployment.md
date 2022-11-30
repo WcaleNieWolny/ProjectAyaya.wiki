@@ -1,4 +1,4 @@
-### deployment modes
+### Deployment modes
 
 There are are two ways to deploy this plugin.
 
@@ -14,18 +14,18 @@ Windows support is in the [TODO list](https://github.com/WcaleNieWolny/ProjectAy
  
 If you are running a Linux system it should be as simple as downloading the latest nightly build from [the release page](https://github.com/WcaleNieWolny/ProjectAyaya/releases/tag/nightly) or from [actions tab](https://github.com/WcaleNieWolny/ProjectAyaya/actions).
 
-### how to build build from source
+### How to build build from source
 
 This guide will be for the GNU/Linux x86 system however it will include tips on how to do this on other platforms.
 
-### requirements
+### Requirements
 
 * [ffmpeg](https://ffmpeg.org/)
 * [rust stable build tools](https://github.com/rust-lang/rustup)
 * [make](https://www.gnu.org/software/make/)
 * java 17 (I would recommend using [SDKMAN](https://sdkman.io/))
 
-## How to get required dependency
+### How to get required dependency
 It depends on your system. I will start with ffmpeg. [The ffmpeg crate wiki](https://github.com/zmwangx/rust-ffmpeg/wiki/Notes-on-building) has some useful information on how to build the project however I did not found that to be useful. 
 
 For [arch](https://archlinux.org/) based system I believe that this will install ffmpeg
