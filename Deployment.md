@@ -18,7 +18,7 @@ If you are running a Linux system it should be as simple as downloading the late
 
 This guide will be for the GNU/Linux x86 system however it will include tips on how to do this on other platforms.
 
-## requirements
+### requirements
 
 * [ffmpeg](https://ffmpeg.org/)
 * [rust stable build tools](https://github.com/rust-lang/rustup)
@@ -47,7 +47,7 @@ Rustup is documented [here](https://rust-lang.github.io/rustup/installation/inde
 
 Java is very platform dependent so I will not be covering. Just google it.
 
-## How to compile jar ON GNU/LINUX x86
+### How to compile jar ON GNU/LINUX x86
 - clone the project with `git clone https://github.com/WcaleNieWolny/ProjectAyaya.git`
 - cd into that dir with `cd ProjectAyaya`
 - run `make`
