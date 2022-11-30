@@ -1,3 +1,3 @@
-[Pre deployment](https://github.com/WcaleNieWolny/ProjectAyaya/wiki/Pre-deployment)
-
-[Deployment](https://github.com/WcaleNieWolny/ProjectAyaya/wiki/Deployment)
+  * [Home](./Home)
+  * [Pre deployment](./Pre-deployment)
+  * [Deployment](./Deployment)
