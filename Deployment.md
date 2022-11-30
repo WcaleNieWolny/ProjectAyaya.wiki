@@ -34,7 +34,9 @@ sudo pacman -S ffmpeg-full
 ```
 
 For [ubuntu](https://ubuntu.com/) based systems this should work fine
-```sudo apt install -y libavcodec-dev libavformat-dev libavutil-dev libavfilter-dev libavdevice-dev```
+```
+sudo apt install -y libavcodec-dev libavformat-dev libavutil-dev libavfilter-dev libavdevice-dev
+```
 
 Make is also very platform dependent but for arch based system this command will install it
 ```
