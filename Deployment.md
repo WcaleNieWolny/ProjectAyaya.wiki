@@ -54,3 +54,27 @@ Java is very platform dependent so I will not be covering. Just google it.
 - cd into that dir with `cd ProjectAyaya`
 - run `make`
 - go to `/minecraft/build/libs` and use the `minecraft-1.0-SNAPSHOT-dev-all.jar` as the plugin jar
+
+### Running on unsupported targets
+
+There is a way to run this plugin on any target (that has FFMPEG support).
+If you are running a UNIX based system (macOS, bsd, linux for arm, etc):
+Similar commands need to be executed on windows
+
+```
+git clone https://github.com/WcaleNieWolny/ProjectAyaya.git
+cd ProjectAyaya
+cd ayaya_native
+cd ..
+cargo build --profile production
+./gradlew.sh :minecraft:build  
+```
+
+In `/minecraft/build/libs` `minecraft-1.0-SNAPSHOT-dev-all.jar` will be created. This is the plugin jar.
+In `/ayaya_native/target/production/libayaya_native.so` (or .dll if you are building this for windows) file will get created
+
+Move both of these files to the plugins folder and add change the server startup command to look something like this
+```
+java -Djava.library.path=ABSOLUTE_PATH_TO_SERVER_PLUGIN FOLDER -Dme.wcaleniewolny.ayaya.unsafe=true -jar server.jar
+```
+This should enable unsafe native lib loading, and allow you to run this plugin on other platform then GNU/Linux x86. 
