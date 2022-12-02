@@ -10,7 +10,10 @@ Prebuild jar is currently available for the following platforms:
 
 Windows support is in the [TODO list](https://github.com/WcaleNieWolny/ProjectAyaya) however it is currently not implemented.
 
-### supported prebuild jar platforms deployment
+### Prebuild jar requirements
+ - [ffmpeg](https://ffmpeg.org/)
+
+### Supported prebuild jar platforms deployment
  
 If you are running a Linux system it should be as simple as downloading the latest nightly build from [the release page](https://github.com/WcaleNieWolny/ProjectAyaya/releases/tag/nightly) or from [actions tab](https://github.com/WcaleNieWolny/ProjectAyaya/actions).
 
