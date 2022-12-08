@@ -9,7 +9,7 @@ Prebuild jar is currently available for the following platforms:
  - x86 GNU/Linux
  - x86 Windows 10 (tested on 10, 11 __should__ work)
 
-Windows support is implemented, however it requires that you have FFmpeg, and libav in the path folder.
+Windows support is implemented, if out want to use is you should follow [this guide](https://github.com/WcaleNieWolny/ProjectAyaya/wiki/Windows-FFMPEG-guide) in order to get the required dependencies 
 
 ### Prebuild jar requirements
  - [FFmpeg](https://ffmpeg.org/)
