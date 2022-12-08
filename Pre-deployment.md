@@ -16,7 +16,7 @@ However please see [limitations](#limitations)
 
 Single threaded is by far the most production ready. It has great error handling but is quite slow compered to other modes.
 Multi threaded **SHOULD** be production ready, however due to the increased complexity of the implementation it has a greater chance of crashing.
-Map Server is similar to multi threaded, however due to the required mode I would not use it in a production environment.
+Map Server is similar to multi threaded, however due to the required mod I would not use it in a production environment.
 One important thing to know about the `Multi threaded` and `Map Server` map is that a [rust panic](https://doc.rust-lang.org/std/macro.panic.html) could happen in async environment. That could have unknown effects for spigot execution.
 
 ### Limitations
