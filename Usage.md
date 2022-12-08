@@ -1,4 +1,4 @@
-At this stage you have already (installed or compiled)[https://github.com/WcaleNieWolny/ProjectAyaya/wiki/Deployment] this plugin. Now you want to play a video in minecraft. This guide will cover basic usage of this plugin. 
+At this stage you have already [installed or compiled](https://github.com/WcaleNieWolny/ProjectAyaya/wiki/Deployment) this plugin. Now you want to play a video in minecraft. This guide will cover basic usage of this plugin. 
 
 **NOTE: This guide will not cover using the `Map Server` mode!**
 
