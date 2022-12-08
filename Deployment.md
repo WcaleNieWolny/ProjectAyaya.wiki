@@ -9,10 +9,10 @@ Prebuild jar is currently available for the following platforms:
  - x86 GNU/Linux
  - x86 Windows 10 (tested on 10, 11 __should__ work)
 
-Windows support is implemented, however it requires that you have ffmpeg, and libav in the path folder.
+Windows support is implemented, however it requires that you have FFmpeg, and libav in the path folder.
 
 ### Prebuild jar requirements
- - [ffmpeg](https://ffmpeg.org/)
+ - [FFmpeg](https://ffmpeg.org/)
 
 ### Prebuild jar deployment
 There are 2 versions of prebuild jar:
@@ -34,7 +34,7 @@ This guide will be for the GNU/Linux x86 system however it will include tips on 
 
 ### Requirements
 
-* [ffmpeg](https://ffmpeg.org/)
+* [FFmpeg](https://ffmpeg.org/)
 * [rust stable build tools](https://github.com/rust-lang/rustup)
 * [make](https://www.gnu.org/software/make/)
 * [docker](https://www.docker.com/) (only when cross compiling for windows)
@@ -42,9 +42,9 @@ This guide will be for the GNU/Linux x86 system however it will include tips on 
 * java 17 (I would recommend using [SDKMAN](https://sdkman.io/))
 
 ### How to get required dependency
-It depends on your system. I will start with ffmpeg. [The ffmpeg crate wiki](https://github.com/zmwangx/rust-ffmpeg/wiki/Notes-on-building) has some useful information on how to build the project however I did not found that to be useful. 
+It depends on your system. I will start with FFmpeg. [The FFmpeg crate wiki](https://github.com/zmwangx/rust-ffmpeg/wiki/Notes-on-building) has some useful information on how to build the project however I did not found that to be useful. 
 
-For [arch](https://archlinux.org/) based system I believe that this will install ffmpeg
+For [arch](https://archlinux.org/) based system I believe that this will install FFmpeg
 ```
 sudo pacman -S ffmpeg-full
 ```
@@ -80,7 +80,7 @@ Java is very platform dependent so I will not be covering. Just google it.
 
 ### Running on unsupported targets
 
-There is a way to run this plugin on any target (that has FFMPEG support).
+There is a way to run this plugin on any target (that has FFmpeg support).
 If you are running a UNIX based system (macOS, bsd, linux for arm, etc):
 Similar commands need to be executed on windows
 
