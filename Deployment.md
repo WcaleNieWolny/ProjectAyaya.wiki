@@ -14,6 +14,13 @@ Windows support is implemented, however it requires that you have ffmpeg, and li
 ### Prebuild jar requirements
  - [ffmpeg](https://ffmpeg.org/)
 
+### Prebuild jar deployment
+There are 2 versions of prebuild jar:
+ - Stable (Out of date build that does not include any braking changes that could crash production env) 
+ - [Nightly](https://github.com/WcaleNieWolny/ProjectAyaya/releases/tag/nightly) (Build from latest commit. Could include braking changes, however it will have more bug fixes)
+
+Download the preferred plugin from [here](https://github.com/WcaleNieWolny/ProjectAyaya/releases) and put in plugins folder
+
 ### Supported prebuild jar platforms deployment
  
 If you are running a Linux system it should be as simple as downloading the latest nightly build from [the release page](https://github.com/WcaleNieWolny/ProjectAyaya/releases/tag/nightly) or from [actions tab](https://github.com/WcaleNieWolny/ProjectAyaya/actions).
