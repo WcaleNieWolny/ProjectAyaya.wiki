@@ -3,9 +3,9 @@
  - go to [this page](https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest)
  - click on the build shown on the screenshot
 
+![image](https://user-images.githubusercontent.com/50914789/218261589-71ddcedc-db22-45aa-b566-9d3fc83ca9f5.png)
 
-![1](https://user-images.githubusercontent.com/50914789/206531638-e57a740f-f98c-49d6-a84c-0e8256f6535a.png)
-
+NOTE: Your folder will be named a bit differently then mine, this is total normal
 
  - open the folder where you downloaded this file
  - click on the file (without opening it)
