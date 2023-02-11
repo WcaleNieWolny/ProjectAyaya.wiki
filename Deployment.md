@@ -25,12 +25,12 @@ Download the preferred plugin from [here](https://github.com/WcaleNieWolny/Proje
  
 If you are running a Linux system it should be as simple as downloading the latest nightly build from [the release page](https://github.com/WcaleNieWolny/ProjectAyaya/releases/tag/nightly) or from [actions tab](https://github.com/WcaleNieWolny/ProjectAyaya/actions).
 
-If you are trying to compile this from windows it will require [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
-Compiling natively in windows is not tested. If you succeeded to compile it natively in windows please create a PR/issue with details how did you did that.
-
 ### How to build build from source
 
 This guide will be for the GNU/Linux x86 system however it will include tips on how to do this on other platforms.
+
+If you are trying to compile this from windows it will require [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+Compiling natively in windows is not tested. If you succeeded to compile it natively in windows please create a PR/issue with details how did you did that.
 
 ### Requirements
 
@@ -42,7 +42,11 @@ This guide will be for the GNU/Linux x86 system however it will include tips on 
 * java 17 (I would recommend using [SDKMAN](https://sdkman.io/))
 
 ### How to get required dependency
-It depends on your system. I will start with FFmpeg. [The FFmpeg crate wiki](https://github.com/zmwangx/rust-ffmpeg/wiki/Notes-on-building) has some useful information on how to build the project however I did not found that to be useful. 
+It depends on your system. However bellow there are some commands. 
+
+**Installing FFmpeg:**
+
+[The FFmpeg crate wiki](https://github.com/zmwangx/rust-ffmpeg/wiki/Notes-on-building) has some useful information on how to build the project however I did not found that to be useful. 
 
 For [arch](https://archlinux.org/) based system I believe that this will install FFmpeg
 ```
@@ -60,6 +64,7 @@ Make is also very platform dependent but for arch based system this command will
 ```
 sudo pacman -S make
 ```
+**Installing make:**
 
 if you are running a ubuntu based machine please follow [this tutorial](https://www.geeksforgeeks.org/how-to-install-make-on-ubuntu/) on how to download make
 
@@ -67,6 +72,8 @@ For gentoo run
 ```
 sudo emerge --ask sys-devel/make
 ```
+
+**Installing other dependencies:**
 
 Rustup is documented [here](https://rust-lang.github.io/rustup/installation/index.html)
 
