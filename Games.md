@@ -6,6 +6,7 @@ Yes, it does. It has an universal application (gaming focused) engine dedicated 
 | Game name     | Required screen size | FPS    |Stability       |
 |:---------------:|:---:               | :----: |:-----------:   |
 | falling_blocks |640 x 640 (5 x 5)   |60FPS   | Very stable ✅  |
+| snake          |640 x 640 (5 x 5)   |6 FPS   | Very stable ✅  |
 
 ### How to setup gaming
 
@@ -20,7 +21,7 @@ video game [name] [game_name]
 
 ### Performance
 
-This game engine was made to be efficient. It uses only 1 CPU thread per game but it will heavily use that one thread. It also was made to save network bandwidth by compressing 2/3 packets. It generates a diff from old frame and a new one and sens only the bits that changed. If no change was done during this new frame no data will be send.
+This game engine was made to be efficient. It uses only 1 CPU thread per game but it will heavily use that one thread. It also was made to save network bandwidth by compressing 2/3 packets. It generates a diff from old frame and a new one and sends only the bits that changed. If no change was done during this new frame no data will be send.
 
 ### Input
 
@@ -43,7 +44,7 @@ A ⭐ also would be appreciated
 
 ![image](https://user-images.githubusercontent.com/50914789/211210894-a4180f37-0459-4320-b22e-4fe365ca19e2.png)
 
-After that you need to add you game name [here](https://github.com/WcaleNieWolny/ProjectAyaya/blob/21b3014979878ae6a6ba30416da3c82bb7ed573b/minecraft/src/main/kotlin/me/wcaleniewolny/ayaya/minecraft/command/VideoCommandCompletion.kt#L42) and add a match statement [here](https://github.com/WcaleNieWolny/ProjectAyaya/blob/21b3014979878ae6a6ba30416da3c82bb7ed573b/ayaya_native/src/player/game_player.rs#L146)
-Then you implement this game in a new rust file. Create a 'your_game.rs' file in the [player](https://github.com/WcaleNieWolny/ProjectAyaya/blob/21b3014979878ae6a6ba30416da3c82bb7ed573b/ayaya_native/src/player/game_player.rs#L146) folder, add `pub mod your_game;` into [mod.rs](https://github.com/WcaleNieWolny/ProjectAyaya/blob/master/ayaya_native/src/player/mod.rs), create a new struct like so `pub struct YourGame {}` in `your_game.rs` and do `impl Game for YourGame {}`. You can use [this](https://github.com/WcaleNieWolny/ProjectAyaya/blob/master/ayaya_native/src/player/falling_blocks.rs) as an example. Just remember - YOU are responsible for all the calls to the [VideoCanvas struct](https://github.com/WcaleNieWolny/ProjectAyaya/blob/21b3014979878ae6a6ba30416da3c82bb7ed573b/ayaya_native/src/player/game_player.rs#L26). There are no sanity validations! After you finish please create a [PR](https://github.com/WcaleNieWolny/ProjectAyaya/pulls) 😃 
+After that you need to add you game name [here](https://github.com/WcaleNieWolny/ProjectAyaya/blob/21b3014979878ae6a6ba30416da3c82bb7ed573b/minecraft/src/main/kotlin/me/wcaleniewolny/ayaya/minecraft/command/VideoCommandCompletion.kt#L42) and add a match statement [here](https://github.com/WcaleNieWolny/ProjectAyaya/blob/0d15f3c0664515d12b659a6398121c6052863224/ayaya_native/main/src/player/game_player.rs#L234)
+Then you implement this game in a new rust file. Create a 'your_game.rs' file in the [apps](https://github.com/WcaleNieWolny/ProjectAyaya/tree/master/ayaya_native/main/src/apps) folder, add `pub mod your_game;` into [mod.rs](https://github.com/WcaleNieWolny/ProjectAyaya/blob/master/ayaya_native/main/src/apps/mod.rs), create a new struct like so `pub struct YourGame {}` in `your_game.rs` and do `impl Game for YourGame {}`. You can use [this](https://github.com/WcaleNieWolny/ProjectAyaya/blob/master/ayaya_native/main/src/apps/falling_blocks.rs) as an example. Just remember - YOU are responsible for all the calls to the [VideoCanvas struct](https://github.com/WcaleNieWolny/ProjectAyaya/blob/0d15f3c0664515d12b659a6398121c6052863224/ayaya_native/main/src/player/game_player.rs#L47). There are no sanity validations! After you finish please create a [PR](https://github.com/WcaleNieWolny/ProjectAyaya/pulls) 😃 
 
   
