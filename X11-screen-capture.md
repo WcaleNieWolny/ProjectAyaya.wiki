@@ -7,8 +7,8 @@ No, unfortunately this is not possible. [FFmpeg has a way to capture screen on w
 ### How to use this?
 Create a screen using the following formula
 ```
-WIDTH = ⌈MONITOR_WIDTH / 128⌉ (example: 3440 / 128 = 26.875, so width = 27)
-HEIGHT = ⌈MONITOR_HEIGHT / 128⌉ rounded up (example: 1440 / 128 = 11.25, so height = 12)
+WIDTH = ceil(MONITOR_WIDTH / 128) (example: 3440 / 128 = 26.875, so width = 27)
+HEIGHT = ceil(MONITOR_HEIGHT / 128) rounded up (example: 1440 / 128 = 11.25, so height = 12)
 ```
 Next use the following command:
 ```
