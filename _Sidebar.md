@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Pre deployment](./Pre-deployment)
   * [Windows FFmpeg guide](./Windows-FFMPEG-guide)
+  * [Windows bootstrap](./Windows-FFmpeg-bootstrap)
   * [Deployment](./Deployment)
   * [Usage](./Usage)
   * [Games](./Games)
